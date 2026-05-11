@@ -9,6 +9,52 @@ export default function App() {
 
   const API_BASE = import.meta.env.VITE_API_BASE_URL;
 
+  const quotes = [
+    {
+      text: "Part of the journey is the end.",
+      speaker: "Tony Stark",
+    },
+    {
+      text: "I can do this all day.",
+      speaker: "Steve Rogers",
+    },
+    {
+      text: "With great power comes great responsibility.",
+      speaker: "Uncle Ben",
+    },
+    {
+      text: "Wakanda forever!",
+      speaker: "T’Challa",
+    },
+    {
+      text: "Whatever it takes.",
+      speaker: "Avengers",
+    },
+    {
+      text: "Genius, billionaire, playboy, philanthropist.",
+      speaker: "Tony Stark",
+    },
+    {
+      text: "The hardest choices require the strongest wills.",
+      speaker: "Thanos",
+    },
+    {
+      text: "That’s my secret, Cap. I’m always angry.",
+      speaker: "Bruce Banner",
+    },
+    {
+      text: "No amount of money ever bought a second of time.",
+      speaker: "Tony Stark",
+    },
+    {
+      text: "We never lose our demons, Mordo. We only learn to live above them.",
+      speaker: "Ancient One",
+    },
+  ];
+
+  const randomQuote =
+    quotes[Math.floor(Math.random() * quotes.length)];
+
   const isValidUrl = (value) => {
     try {
       new URL(value);
@@ -55,6 +101,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-black text-white flex items-center justify-center px-4 py-8">
       <div className="w-full max-w-2xl bg-zinc-900 border border-zinc-800 rounded-3xl shadow-2xl p-5 sm:p-8">
+        
         <div className="text-center mb-8">
           <h1 className="text-4xl sm:text-5xl font-bold mb-3 bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent break-words">
             SnapLink
@@ -66,6 +113,7 @@ export default function App() {
         </div>
 
         <div className="space-y-4">
+          
           <input
             type="text"
             placeholder="Paste your long URL here..."
@@ -100,11 +148,13 @@ export default function App() {
 
           {shortUrl && (
             <div className="bg-zinc-800 border border-zinc-700 rounded-2xl p-4 sm:p-5 mt-6">
+              
               <p className="text-zinc-400 mb-3 text-sm sm:text-base">
                 Your Short URL
               </p>
 
               <div className="flex flex-col md:flex-row gap-3">
+                
                 <input
                   type="text"
                   value={shortUrl}
@@ -123,8 +173,15 @@ export default function App() {
           )}
         </div>
 
-        <div className="mt-8 text-center text-zinc-500 text-xs sm:text-sm">
-          Built with React + Express + MongoDB
+        <div className="mt-10 border-t border-zinc-800 pt-6 text-center">
+          
+          <p className="text-zinc-300 italic text-sm sm:text-base leading-relaxed">
+            "{randomQuote.text}"
+          </p>
+
+          <p className="mt-3 text-cyan-400 text-xs sm:text-sm font-semibold tracking-wide uppercase">
+            — {randomQuote.speaker}
+          </p>
         </div>
       </div>
     </div>
