@@ -10,47 +10,47 @@ export default function App() {
   const API_BASE = import.meta.env.VITE_API_BASE_URL;
 
   const quotes = [
-    {
-      text: "Part of the journey is the end.",
-      speaker: "Tony Stark",
-    },
-    {
-      text: "I can do this all day.",
-      speaker: "Steve Rogers",
-    },
-    {
-      text: "With great power comes great responsibility.",
-      speaker: "Uncle Ben",
-    },
-    {
-      text: "Wakanda forever!",
-      speaker: "T’Challa",
-    },
-    {
-      text: "Whatever it takes.",
-      speaker: "Avengers",
-    },
-    {
-      text: "Genius, billionaire, playboy, philanthropist.",
-      speaker: "Tony Stark",
-    },
-    {
-      text: "The hardest choices require the strongest wills.",
-      speaker: "Thanos",
-    },
-    {
-      text: "That’s my secret, Cap. I’m always angry.",
-      speaker: "Bruce Banner",
-    },
-    {
-      text: "No amount of money ever bought a second of time.",
-      speaker: "Tony Stark",
-    },
-    {
-      text: "We never lose our demons, Mordo. We only learn to live above them.",
-      speaker: "Ancient One",
-    },
-  ];
+  {
+    text: "Why do we fall, sir? So that we can learn to pick ourselves up.",
+    speaker: "Alfred Pennyworth",
+  },
+  {
+    text: "It's not who I am underneath, but what I do that defines me.",
+    speaker: "Batman",
+  },
+  {
+    text: "With great power comes great responsibility.",
+    speaker: "Uncle Ben",
+  },
+  {
+    text: "I am inevitable.",
+    speaker: "Thanos",
+  },
+  {
+    text: "I am Iron Man.",
+    speaker: "Tony Stark",
+  },
+  {
+    text: "Some men just want to watch the world burn.",
+    speaker: "Alfred Pennyworth",
+  },
+  {
+    text: "The hardest choices require the strongest wills.",
+    speaker: "Thanos",
+  },
+  {
+    text: "You either die a hero or live long enough to see yourself become the villain.",
+    speaker: "Harvey Dent",
+  },
+  {
+    text: "A hero can be anyone.",
+    speaker: "Batman",
+  },
+  {
+    text: "Whatever happens tomorrow, you must promise me one thing. That you will stay who you are.",
+    speaker: "Erskine",
+  },
+];
 
   const randomQuote =
     quotes[Math.floor(Math.random() * quotes.length)];
