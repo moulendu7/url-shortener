@@ -54,12 +54,8 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-black text-white flex items-center justify-center px-4 py-8">
-      
       <div className="w-full max-w-2xl bg-zinc-900 border border-zinc-800 rounded-3xl shadow-2xl p-5 sm:p-8">
-        
-        {/* Header */}
         <div className="text-center mb-8">
-          
           <h1 className="text-4xl sm:text-5xl font-bold mb-3 bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent break-words">
             SnapLink
           </h1>
@@ -70,7 +66,6 @@ export default function App() {
         </div>
 
         <div className="space-y-4">
-          
           <input
             type="text"
             placeholder="Paste your long URL here..."
@@ -105,13 +100,11 @@ export default function App() {
 
           {shortUrl && (
             <div className="bg-zinc-800 border border-zinc-700 rounded-2xl p-4 sm:p-5 mt-6">
-              
               <p className="text-zinc-400 mb-3 text-sm sm:text-base">
                 Your Short URL
               </p>
 
               <div className="flex flex-col md:flex-row gap-3">
-                
                 <input
                   type="text"
                   value={shortUrl}
@@ -129,6 +122,7 @@ export default function App() {
             </div>
           )}
         </div>
+
         <div className="mt-8 text-center text-zinc-500 text-xs sm:text-sm">
           Built with React + Express + MongoDB
         </div>
